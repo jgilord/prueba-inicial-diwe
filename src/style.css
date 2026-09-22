@@ -1,0 +1,25 @@
+body {
+  height: 100dvh;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg);
+
+  /* Variables de colores */
+  --bg: black;
+  --border: #262626;
+
+}
+
+header {
+  height: 4rem;
+  border: 1px 0 solid var(--border);
+}
+
+main {
+  height: 100%;
+}
+
+footer {
+  height: 8rem;
+}
