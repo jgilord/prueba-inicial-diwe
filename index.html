@@ -3,12 +3,82 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Prueba Inicial</title>
+  <title>Ristorante Joseda - Prueba Inicial</title>
   <link rel="stylesheet" href="src/style.css">
+  <link rel="icon" href="public/logo.svg" type="image/x-icon">
 </head>
 <body>
-  <header></header>
-  <main></main>
-  <footer></footer>
+  <header>
+    <div class="header-title">
+      <img src="public/logo.svg" alt="" class="header-icon">
+      <h1 class="header-text">Ristorante Joseda</h1>
+    </div>
+    <nav class="header-nav">
+      <ul class="header-list">
+        <li><a href="contacto" class="header-nav-element">Inicio</a></li>
+        <li><a href="carta" class="header-nav-element">Carta</a></li>
+        <li><a href="nosotros" class="header-nav-element">Sobre Nosotros</a></li>
+        <li><a href="contacto" class="header-nav-element">Contacto</a></li>
+        <li><a href="visita" class="header-nav-element-important">Visitanos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Parte principal de la web -->
+  <main>
+    <section class="section-hero">
+      <img class="section-hero-bg" src="public/background.jpg" alt="">
+      <div class="section-hero-content">
+        <h3 class="hero-welcome-text">Bienvenido a</h3>
+        <div class="hero-logo">
+          <img src="public/logo.svg" alt="" class="hero-logo-icon">
+          <h1 class="hero-logo-text">Ristorante Joseda</h1>
+        </div>
+        <p>Nuestro rincón mediterráneo. Aquí no solo servimos comida. compartimos una tradición familiar que se cocina a fuego lento. Cada plato es un viaje a las cocinas de nuestras abuelas, donde el aroma a albahaca fresca, el pan recién horneado y las risas alrededor de la mesa eran el corazón del día. Pasa, ponte cómodo y siéntete en casa.</p>
+      </div>
+    </section>
+
+    <section class="section-description">
+      <div class="section-description-text">
+        <h4>El Secreto de Nuestra Pasta</h4>
+        <p>
+          <b>Hecha a mano, cada mañana.</b>
+          No compramos nuestra pasta, la creamos. Usamos sémola de trigo duro seleccionada y huevos frescos para conseguir la textura perfecta, esa que abraza la salsa en cada bocado. Es un proceso lento, pero cuando pruebes el primer plato, entenderás por qué vale la pena.
+        </p>
+      </div>
+      <img class="section-description-img" src="public/descriptions/pasta.jpg" alt="">
+    </section>
+
+    <section class="section-description section-description-left">
+      <img class="section-description-img" src="public/descriptions/horno.jpg" alt="">
+      <div class="section-description-text">
+        <h4>El Horno de Leña</h4>
+        <p>
+          <b>Crujiente, ligera y con sabor a leña.</b>
+          Nuestras pizzas siguen la tradición napolitana: una masa madre que reposa durante 48 horas para ser ligera y digestiva, estirada a mano por nuestros maestros pizzeros y cocinada a altísima temperatura con madera de encina. El resultado es una corteza alta, esponjosa y con el toque ahumado perfecto.
+        </p>
+      </div>
+    </section>
+    
+    <section class="section-description">
+      <div class="section-description-text">
+        <h4>Para Compartir</h4>
+        <p>
+          <b>Porque la vida sabe mejor brindando.</b>
+          Una buena comida italiana no está completa sin un buen vino de la casa y una conversación que se alarga. Hemos seleccionado etiquetas que combinan a la perfección con la intensidad de nuestros platos, trayendo lo mejor de los viñedos italianos a tu copa.
+        </p>
+      </div>
+      <img class="section-description-img" src="public/descriptions/compartir.jpg" alt="">
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-logo">
+      <img src="public/logo.svg" alt="" class="footer-logo-icon">
+      <h1 class="footer-logo-text">Ristorante Joseda</h1>
+      <span class="footer-logo-copy">© José David Gil - Diseño de interfaces Web - 2º DAW 2026</span>
+    </div>
+
+  </footer>
 </body>
 </html>
